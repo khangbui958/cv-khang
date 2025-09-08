@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>CV cá nhân</title>
+  <style>
+    *{box-sizing:border-box}
+    body{font-family: Arial, Helvetica, sans-serif; margin:0; background:#88E8F2; color:#222}
+    .wrap{max-width:1000px; margin:24px auto; padding:16px}
+
+      .header{display:flex; gap:16px; align-items:center}
+    .avatar{width:96px; height:96px; border-radius:50%; object-fit:cover; border:3px solid #fff; box-shadow:0 2px 6px rgba(0,0,0,0.1)}
+    .name-block h1{margin:0; font-size:26px}
+    .name-block p{margin:6px 0 0; color:var(--muted)}
+
+    .columns{display:flex; gap:20px; margin-top:20px}
+    .col-left{width:300px}
+    .col-right{flex:1}
+
+    .card{background:#fff; padding:16px; border-radius:8px; box-shadow:0 2px 8px rgba(0,0,0,0.06); margin-bottom:16px}
+    .card h2{margin:0 0 10px; font-size:16px; color:var(--accent)}
+    .card p, .card li{color:#333}
+    .contact-list{list-style:none; padding:0; margin:0}
+    .contact-list li{margin:8px 0; color:var(--muted)}
+
+    .skills{display:flex; flex-wrap:wrap; gap:8px}
+    .skill{background:#eef6ff; color:var(--accent); padding:6px 10px; border-radius:999px; font-size:13px}
+
+    .experience{margin-bottom:12px}
+    .job-title{font-weight:700}
+    .job-meta{color:var(--muted); font-size:13px; margin-bottom:6px}
+
+    
+
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="header card">
+      <img class="avatar" src="https://media.licdn.com/dms/image/v2/D4D03AQFbKrxFj7Ac9w/profile-displayphoto-shrink_400_400/B4DZkpGgmwJYAg-/0/1757331196728?e=1759968000&v=beta&t=KGQafSOg819_06H5h4YCUR9fGqpfYHHfbP191xJSdCk" alt="Ảnh cá nhân">
+      <div class="name-block">
+        <h1>Bùi Tuấn Khang</h1>
+        <p>Frontend Developer • 20 năm kinh nghiệm</p>
+        <p>Đam mê, có tinh thần học hỏi, chăm chỉ.</p>
+      </div>
+    </div>
+
+    <div class="columns">
+      <div class="col-left">
+        <aside class="card">
+          <h2>Liên hệ</h2>
+          <ul class="contact-list">
+            <li>📍 Hòa Bình, Hải Phòng, Việt Nam</li>
+            <li>📞 0867619428</li>
+            <li>✉️ 683102@sv.vnua.edu.vn</li>
+            <li>🔗 <a href="https://www.linkedin.com/in/khangbui958">linkedin.com/in/khangbui958/</a></li>
+          </ul>
+        </aside>
+
+        <div class="card">
+          <h2>Kỹ năng</h2>
+          <div class="skills">
+            <span class="skill">HTML</span>
+            <span class="skill">CSS</span>
+            <span class="skill">JavaScript</span>
+            <span class="skill">SQL</span>
+            <span class="skill">C++</span>
+          </div>
+        </div>
+
+        <div class="card">
+          <h2>Ngôn ngữ</h2>
+          <p>Tiếng Việt (Bản ngữ)</p>
+          <p>Tiếng Anh (Trung bình)</p>
+        </div>
+      </div>
+
+      <div class="col-right">
+        <section class="card">
+          <h2>Kinh nghiệm</h2>
+
+          <div class="experience">
+            <div class="job-title">Frontend Developer — Công ty ABC</div>
+            <div class="job-meta">01/2023 – Hiện tại • Hà Nội</div>
+            <p>Phát triển giao diện web.</p>
+          </div>
+
+          <div class="experience">
+            <div class="job-title">Web Developer — Studio XYZ</div>
+            <div class="job-meta">07/2021 – 12/2022 • Hà Nội</div>
+            <p>Tham gia xây dựng website du lịch.</p>
+          </div>
+        </section>
+
+        <section class="card">
+          <h2>Học vấn</h2>
+          <p><strong>Cử nhân Công nghệ Thông tin</strong> — Học viện Nông Nghiệp Việt Nam (2023 - 2027)</p>
+          <p class="job-meta">Đề tài: Thiết kế web du lịch</p>
+        </section>
+
+        <section class="card">
+          <h2>Dự án tiêu biểu</h2>
+          <p><strong>CV Builder (2024)</strong> — Ứng dụng tạo CV, xuất PDF.</p>
+          <p style="color:var(--muted); margin-top:8px">Vai trò: Thiết kế giao diện.</p>
+        </section>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
